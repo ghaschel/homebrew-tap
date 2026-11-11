@@ -1,8 +1,8 @@
 class Squeezit < Formula
   desc "Lossless image optimizer CLI"
   homepage "https://github.com/ghaschel/squeezit"
-  url "https://registry.npmjs.org/squeezit/-/squeezit-2.6.0.tgz"
-  sha256 "c3ec20554e8c7bfbc685ab119b4ca3fac3683ef0bf0afacfb73d2c36c9d08203"
+  url "https://registry.npmjs.org/squeezit/-/squeezit-2.6.1.tgz"
+  sha256 "6b26c16af07c1487f15860296cee207aaa3da78fca667091995ef6fe0d495e13"
   license "MIT"
 
   depends_on "node"
